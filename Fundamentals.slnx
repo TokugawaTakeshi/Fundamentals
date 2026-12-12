@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CPP/Core/CPP-Core.vcxproj" Id="b4fa14a0-e7bc-44e6-bb3a-c1bf58670888" />
+  <Project Path="CSharp/Core/CSharp-Core.csproj" />
+  <Project Path="ECMAScript/Core/ECMAScript-Core.esproj">
+    <Platform Project="AnyCPU" />
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="ECMAScript/Localizations/Japanese/ECMAScript-Localization-Japanese.esproj">
+    <Platform Project="AnyCPU" />
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
